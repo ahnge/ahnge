@@ -2,7 +2,7 @@
 
 Full stack engineer in Taunggyi, Myanmar. I build with TypeScript, React and Node.js, and I like making things fast.
 
-I work remotely for [X Inc](https://www.xinc.co.jp/) (Tokyo) on [writevideo.ai](https://writevideo.ai), an AI video creation platform. Most of that code is private, so here is the short version of what I do there:
+I worked remotely for [X Inc](https://www.xinc.co.jp/) (Tokyo) on [writevideo.ai](https://writevideo.ai), an AI video creation platform. Most of that code is private, so here is the short version of what I do there:
 
 - **Across the stack.** 300+ merged pull requests since April 2025, on a React and TypeScript editor backed by AWS Amplify (GraphQL, Cognito), Lambda, DynamoDB, S3 and MediaConvert.
 - **Access control.** Password-protected shared videos with token-based access, IP restriction, and server-side permission checks for shared projects and folders.
@@ -18,14 +18,6 @@ I work remotely for [X Inc](https://www.xinc.co.jp/) (Tokyo) on [writevideo.ai](
 | **Backend** | Node.js, Express.js, Prisma, Zod, GraphQL, REST, Django, Laravel |
 | **Data and cloud** | PostgreSQL, MySQL, DynamoDB, AWS (Lambda, S3, Cognito, Amplify) |
 | **Testing** | Vitest, Playwright |
-
-## Things you can read here
-
-- [flavor-wave](https://github.com/ahnge/flavor-wave): first prize at the 2023 JICA Hackathon in Yangon. A web app that resolved order and product-data inconsistencies across five departments of a beverage company. Laravel.
-- [myanmar-geography-json](https://github.com/ahnge/myanmar-geography-json): Myanmar's regions, districts and townships as JSON, with postal codes, coordinates, and English and Burmese names.
-- [thread-clone](https://github.com/ahnge/thread-clone): a clone of Meta's Threads. Django, HTMX, MySQL.
-- [careerhub](https://github.com/ahnge/careerhub): a job portal, my CS50 final project. Laravel, MySQL, Tailwind CSS.
-- [skills](https://github.com/ahnge/skills): the Claude Code skills I use day to day.
 
 ## Writing
 
